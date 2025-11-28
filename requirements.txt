@@ -1,0 +1,13 @@
+# Core
+torch
+torchvision
+numpy
+opencv-python-headless
+Pillow
+requests
+
+# UI
+streamlit>=1.38
+
+# Optional if you use TTA/Albumentations elsewhere (not required for demo)
+# albumentations
